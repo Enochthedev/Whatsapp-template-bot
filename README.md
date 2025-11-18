@@ -2,6 +2,23 @@
 
 A powerful and flexible WhatsApp bot built with TypeScript that supports template-based messaging, custom commands, and more.
 
+## Quick Start
+
+```bash
+# Clone and install
+git clone https://github.com/Enochthedev/Whatsapp-template-bot.git
+cd Whatsapp-template-bot
+npm install
+
+# Configure
+cp .env.example .env
+# Edit .env with your settings
+
+# Run
+npm run dev
+# Scan QR code with WhatsApp
+```
+
 ## Features
 
 - **Template System**: Create and manage reusable message templates with variable support
@@ -177,6 +194,16 @@ Example:
 ADMIN_NUMBERS=1234567890,9876543210
 ```
 
+## Documentation
+
+Comprehensive documentation is available in the `docs/` directory:
+
+- **[Developer Guide](docs/DEVELOPER_GUIDE.md)** - Learn how to add commands, create templates, and extend the bot
+- **[Architecture](docs/ARCHITECTURE.md)** - Understand the system design and architecture
+- **[Integrations](docs/INTEGRATIONS.md)** - Examples of integrating external services (OpenAI, Weather API, etc.)
+- **[Deployment](docs/DEPLOYMENT.md)** - Deploy to various platforms (VPS, Docker, Cloud)
+- **[Contributing](CONTRIBUTING.md)** - Guidelines for contributing to the project
+
 ## Development
 
 ### Scripts
@@ -190,6 +217,10 @@ ADMIN_NUMBERS=1234567890,9876543210
 - `npm run format` - Format code with Prettier
 
 ### Adding New Commands
+
+For detailed instructions on adding commands, see the [Developer Guide](docs/DEVELOPER_GUIDE.md).
+
+Quick example:
 
 1. Open `src/bot/messageHandler.ts`
 2. Add a new case in the `handleCommand` switch statement
@@ -238,13 +269,17 @@ case 'mycommand':
 
 ## Contributing
 
-Contributions are welcome! Please feel free to submit a Pull Request.
+Contributions are welcome! Please read our [Contributing Guidelines](CONTRIBUTING.md) for details on our code of conduct and the process for submitting pull requests.
+
+Quick steps:
 
 1. Fork the repository
 2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+3. Commit your changes (`git commit -m 'feat: add some amazing feature'`)
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
+
+For more details, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
